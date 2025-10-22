@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HardwareManagementSystem", "HardwareManagementSystem\HardwareManagementSystem.csproj", "{F180056A-F448-4525-B76A-D1F1079C0CEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhereHouseManagmentSystemApi", "WhereHouseManagmentSystemApi\WhereHouseManagmentSystemApi.csproj", "{FADB9CD9-A3C1-4A58-B81A-D4C2FF2A2F3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F180056A-F448-4525-B76A-D1F1079C0CEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F180056A-F448-4525-B76A-D1F1079C0CEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F180056A-F448-4525-B76A-D1F1079C0CEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F180056A-F448-4525-B76A-D1F1079C0CEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FADB9CD9-A3C1-4A58-B81A-D4C2FF2A2F3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FADB9CD9-A3C1-4A58-B81A-D4C2FF2A2F3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FADB9CD9-A3C1-4A58-B81A-D4C2FF2A2F3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FADB9CD9-A3C1-4A58-B81A-D4C2FF2A2F3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
